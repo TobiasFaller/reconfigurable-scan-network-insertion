@@ -1,0 +1,5 @@
+pyverilog
+jinja2
+ply
+lark
+dataclasses-json
